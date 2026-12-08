@@ -30,7 +30,7 @@ Das mitgelieferte Python-Script ist nur für die Vorführung gedacht. Damit dür
 
 ### Lizenz
 
-Diese Einschränkung gilt für den eigenen Code des Projekts: die selbst geschriebene Firmware, das PHP-Skript, die eigenen Werkzeuge und diese Texte. Dieser Code darf nur für Versuchszwecke verwendet werden. Jede andere Verwendung braucht eine kostenpflichtige Lizenz des Rechteinhabers. Ohne diese Lizenz ist diese Verwendung nicht erlaubt.
+Diese Einschränkung gilt für den eigenen Code des Projekts: die selbst geschriebene Firmware, das PHP-Skript, die eigenen Werkzeuge und diese Texte. Dieser Code darf nur für Versuchszwecke verwendet werden. Jede andere Verwendung braucht eine kostenpflichtige Lizenz des Rechteinhabers (email: sch@dler.ch). Ohne diese Lizenz ist diese Verwendung nicht erlaubt.
 
 Fremde Bestandteile behalten ihre eigene Lizenz. Die Einschränkung oben gilt für sie nicht.
 
@@ -72,7 +72,7 @@ The included Python script is intended only for demonstration. Pads for actual u
 
 ### License
 
-This restriction applies to the project's own code: the firmware written for this project, the PHP script, the project's own tools, and these texts. This code may be used only for experimental purposes. Any other use requires a paid license from the rights holder. Without that license, that use is not permitted.
+This restriction applies to the project's own code: the firmware written for this project, the PHP script, the project's own tools, and these texts. This code may be used only for experimental purposes. Any other use requires a paid license from the rights holder (email: sch@dler.ch). Without that license, that use is not permitted.
 
 Third-party components keep their own license. The restriction above does not apply to them.
 
